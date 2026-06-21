@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.3.1 — 2026-06-21
+
+Vendored snippet refresh — no code or API change. Re-vendors the
+canonical `## Documentation feedback` block from `agents-md-snippet` to
+the new ask-first wording: an agent now **offers** to file a report,
+**shows the developer the report it would send**, and POSTs **only after
+they confirm** — instead of filing it automatically. Brings the
+first-party (Mode A) block in line with the consumer-side (Mode B)
+consent posture already shipped in v0.3.0. `init` writes the updated
+block; the client `send()` path, privacy guard, and opt-out discovery
+are unchanged.
+
 ## v0.3.0 — 2026-06-09
 
 Consumer / report-anywhere mode. New `ClientOptions` make it safe for an
