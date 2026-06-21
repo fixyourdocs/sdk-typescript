@@ -15,7 +15,7 @@ import type { Report, SendResult, TaskContext } from "./types.js";
 import { assertPublicDocUrl } from "./privacy.js";
 import { assertNotOptedOut, OptOutCache } from "./discovery.js";
 
-const DEFAULT_USER_AGENT = "fixyourdocs-typescript/0.3.0";
+const DEFAULT_USER_AGENT = "fixyourdocs-typescript/0.3.1";
 
 export interface ClientOptions {
   /**
